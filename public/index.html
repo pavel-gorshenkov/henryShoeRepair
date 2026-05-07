@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Homepage for Henry's Shoe Repair</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="images/HENRY_MOOSE2.jpg" alt="Henry's Shoe Repair Logo" class="logoJPG">
+        </div>
+        <address class="contactInfo">
+            <strong>Henry's Shoe Repair</strong><br>
+            37 W. Sheridan Box 706<br>
+            Ely, MN 55731 <br>
+            Taking Orders: <br>
+            (218) 365-7454 Shop<br>
+        </address>
+
+        <nav id="navigationMenu">
+            <button id="aboutButton" class="menuButton">About</button>
+            <button id="emailButton" class="menuButton triggerEmailPopup">Email Us</button>
+            <button id="homeButton" class="menuButton">Home</button>
+        </nav>
+
+    </header>
+
+
+    <main class="banner-container">
+        <img src="images/spencer-bergen-ux44Wi0kEhQ-unsplash.jpg" alt="Banner of lake Superior Coastline"
+            class="banner-img">
+        <div class="wrapper">
+            <div class="henryItemCell">
+                <img src="images/Henrysbrownandblackhogssmall.jpg" alt="Leather Belts for Sale">
+            </div>
+
+            <div class="henryItemCell">
+                <img src="images/henrys_mittens.jpg" alt="Moosehide Chopper Mittens">
+
+            </div>
+            <div class="henryItemCell">
+                <img src="images/leatherwallets.jpg" alt="Leather Wallets">
+
+            </div>
+            <div class="henryItemCell">
+                <img src="images/HenrysTShirt2001small3 (1).jpg" alt="Henrys Tshirts">
+
+            </div>
+
+            <div class="introQuote">
+                Henry's Shoe Repair <br>
+                has been serving the <br>
+                the needs of Loggers, <br>
+                Miners and Trappers <br>
+                since 1973. Feel free <br>
+                to explore our catalog <br>
+                of products made by <br>
+                Minnesotans, <br>
+                for Minnesota. <br>
+            </div>
+
+
+        </div>
+    </main>
+
+    <div id="emailOverlay" class="modalOverlay">
+        <div class="emailContent">
+            <button id="closeButton" class="closeIcon">&times;</button>
+            <h2>This link will redirect <br>
+                you to your default E-Mail <br>
+                service provider, are <br>
+                sure?
+            </h2>
+            <div class="modalActions">
+                <button id="emailCancelButton" class="emailActionButton emailCancel">Cancel</button>
+                <button id="emailOkayButton" class="emailActionButton emailOkay">Okay</button>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <nav id="footerNavigation">
+            <a href="about.html" id="footerAboutButton" class="footerHyperText">About</a>
+            <a href="email.html" id="footerEmailButton" class="footerHyperText triggerEmailPopup">Email Us</a>
+            <a href="home.html" id="footerHomeButton" class="footerHyperText">Home</a>
+        </nav>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
